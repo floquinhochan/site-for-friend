@@ -29,7 +29,7 @@ const informacoesSaude = [
     { tipo: "risco", txt: "⚠️ RISCO: O excesso de peso está diretamente associado ao aumento da pressão arterial (hipertensão) e sobrecarga cardíaca." },
     { tipo: "fato", txt: "Existem gorduras boas (insaturadas) encontradas no azeite de oliva, abacate, nozes e peixes como o salmão." },
     { tipo: "risco", txt: "⚠️ RISCO: A gordura trans, presente em vários alimentos ultraprocessados, eleva o colesterol ruim (LDL) e reduz o bom (HDL)." },
-    { tipo: "fato", txt: "A gordura visceral fica escondida na cavidade abdominal e envolve órgãos vitais como o fígado e os intestinos." },
+    { tipo: "fato", txt: "A gordura visceral fica escondida na cavity abdominal e envolve órgãos vitais como o fígado e os intestinos." },
     { tipo: "risco", txt: "⚠️ RISCO: Autos níveis de gordura visceral aumentam drasticamente a resistência à insulina, podendo levar ao diabetes tipo 2." },
     { tipo: "fato", txt: "O tecido adiposo (gordura) é um órgão endócrino ativo que secreta hormônios como a leptina, que regula o apetite." },
     { tipo: "risco", txt: "⚠️ RISCO: A obesidade sobrecarrega as articulações dos joelhos, quadris e coluna, acelerando o desgaste (artrose)." },
@@ -89,6 +89,8 @@ function finalizarDownloadImediato() {
     document.getElementById('fase-download').classList.add('hidden');
     document.getElementById('fase-revelacao').classList.remove('hidden');
     containerAnuncios.innerHTML = "";
+    downloadTravado = false;
+    adsAbertos = 0;
     musica.pause();
 }
 
@@ -196,6 +198,18 @@ function inicializarRodapeNoticias() {
         textoCompleto += `<span> 🛑 ${noticia} </span>`;
     });
     rodape.innerHTML = textoCompleto + textoCompleto;
+}
+
+function revelarTelaCheia() {
+    downloadTravado = false;
+    adsAbertos = 0;
+    if (containerAnuncios) containerAnuncios.innerHTML = "";
+
+    document.getElementById('layout-geral-pagina').classList.add('hidden');
+    document.getElementById('barra-noticias-rodape').classList.add('hidden');
+    
+    const telaFoto = document.getElementById('tela-cheia-foto');
+    telaFoto.classList.remove('hidden');
 }
 
 atualizarDownload();
