@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📥 Index of /shared/downloads/secure_file_77492.rar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="musica-elevador" src="musica.mp3" loop></audio>
+
+    <div id="layout-geral-pagina" class="layout-global">
+        
+        <div class="sidebar-curiosidades">
+            <h2>💡 CONHECIMENTO EXTRA <br><span class="sub-sidebar">Fatos sobre Obesidade e Saúde</span></h2>
+            
+            <div class="container-bloco-notas">
+                <label for="bloco-notas">📝 BLOCO DE NOTAS RÁPIDAS:</label>
+                <textarea id="bloco-notas" placeholder="Digite suas anotações temporárias aqui..."></textarea>
+            </div>
+
+            <div id="feed-curiosidades">
+                <div class="fato-card">Carregando dados científicos...</div>
+            </div>
+        </div>
+
+        <div class="conteudo-principal">
+            <div class="container">
+                <div id="fase-download">
+                    <h1 id="status-titulo">Preparando servidor para download...</h1>
+                    
+                    <div class="barra-container">
+                        <div id="barra-progresso"></div>
+                    </div>
+                    
+                    <p id="contador">Progresso do Arquivo: <span id="porcentagem">0.00</span>%</p>
+                    <p id="velocidade">Velocidade: 8.4 KB/s (Estimativa: 6 dias e 12 hours)</p>
+                    <p style="font-size: 11px; color: #555;">Arquivo: secure_package_encrypted_v2.part1.rar (8.4 GB)</p>
+                </div>
+
+                <div id="fase-revelacao" class="hidden">
+                    <h1>Download Concluído!</h1>
+                    <p style="color: #00ff66; font-weight: bold; margin-bottom: 20px;">O arquivo foi descompactado com sucesso.</p>
+                    <button onclick="revelarTelaCheia()" class="btn-abrir">Abrir Arquivo</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="barra-noticias-rodape" class="marquee-noticias">
+        <div class="plantao-tag">PLANTÃO SAÚDE</div>
+        <div class="marquee-texto" id="noticias-feed"></div>
+    </div>
+
+    <div id="container-anuncios"></div>
+
+    <div id="tela-cheia-foto" class="hidden text-center">
+        <img src="sua-foto.jpg" alt="Arquivo Extraído">
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
